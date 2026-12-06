@@ -1,6 +1,8 @@
 # Quantum One-Liner Sprint
 
-[![make.fun](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/competitions/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/bento14/quantum-one-liner-sprint/rank.svg)](https://make.fun/competitions/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/bento14/quantum-one-liner-sprint/reward.svg)](https://make.fun/competitions/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
 Entry for [Quantum One-Liner Sprint](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676) on make.fun — one funny line, spoken by a quantum computer.
 
